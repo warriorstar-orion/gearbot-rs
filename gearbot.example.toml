@@ -1,0 +1,9 @@
+[integrations]
+codedb_connection_string = "mysql://foo:bar@localhost/NOT_A_REAL_DATABASE"
+discord_api_key = "NOT_A_REAL_DISCORD_API_KEY"
+
+[github]
+repo_owner = "ParadiseSS13"
+repo = "Paradise"
+sensitive_prs = []
+api_token = "ghp_NOT_A_REAL_API_TOKEN"

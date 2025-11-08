@@ -1,0 +1,23 @@
+[package]
+name = "gearbot-rs"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "gearbot"
+path = "src/main.rs"
+
+[dependencies]
+chrono = "0.4.42"
+clap = { version = "4.5.51", features = ["derive"] }
+octocrab = "0.47.1"
+phf = { version = "0.13.1", features = ["macros"]}
+poise = "0.6.1"
+sea-orm = { version = "2.0.0-rc.18", features = [ "sqlx-mysql", "runtime-tokio-native-tls", "macros", "with-chrono" ] }
+serde = "1.0.228"
+slog = "2.8.2"
+sloggers = "2.2.0"
+sqlx = { version = "0.8.6", default-features = false, features = ["runtime-tokio", "tls-native-tls", "mysql"] }
+thiserror = "2.0.17"
+tokio = { version = "1.48.0", features = ["full"] }
+toml = "0.9.8"
